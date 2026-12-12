@@ -19,4 +19,4 @@ python -m pip install -r req.txt
 python bot.py
 ```
 
-[Меню бота](handlers.py) · [Расписание](utils.py) · [Хранение списка](database.py)
+[<kbd>Меню бота</kbd>](handlers.py) · [<kbd>Расписание</kbd>](utils.py) · [<kbd>Хранение списка</kbd>](database.py)
