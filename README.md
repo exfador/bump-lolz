@@ -19,4 +19,4 @@ python -m pip install -r req.txt
 python bot.py
 ```
 
-[<kbd>Меню бота</kbd>](handlers.py) · [<kbd>Расписание</kbd>](utils.py) · [<kbd>Хранение списка</kbd>](database.py)
+[<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-menyu-bota-4470.svg" alt="Меню бота" align="middle">](handlers.py) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-raspisanie-a75d.svg" alt="Расписание" align="middle">](utils.py) [<img src="https://raw.githubusercontent.com/exfador/exfador/b1d9eb9efe112dee19326035ee62d0e062d17ce2/assets/buttons/nav-hranenie-spiska-f6c2.svg" alt="Хранение списка" align="middle">](database.py)
