@@ -1,5 +1,3 @@
-![Lolzteam](https://raw.githubusercontent.com/exfador/exfador/fdb1a880080dd2e3558e6246f057c2256d9ee6ba/assets/cxh-bump-lolz.png)
-
 # Темы Lolzteam в Telegram
 
 Отправьте `/start`. В меню бота можно добавить тему в список, проверить сохранённые записи или запросить поднятие. Удаление записи из списка бота оставляет саму тему на площадке.
